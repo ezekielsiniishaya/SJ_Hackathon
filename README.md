@@ -203,3 +203,20 @@ A simple messaging feature allowing users to communicate privately.
 
 
 
+
+# Deploy
+
+The app is a Node web service backed by MongoDB. `render.yaml` describes the deployment as a Render Blueprint.
+
+1. Create a MongoDB database (for example MongoDB Atlas) and copy its connection string.
+2. On Render choose **New > Blueprint** and connect this repository, or use the button:
+   [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ezekielsiniishaya/SJ_Hackathon)
+3. Set `MONGO_URI` and `JWT_SECRET` in the service environment.
+
+Local development:
+
+```bash
+cp .env.example .env   # then fill in the values
+npm install
+npm start
+```
