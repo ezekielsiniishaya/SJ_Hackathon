@@ -1,4 +1,6 @@
 # SJ_Hackathon
+
+**Static demo:** https://ezekielsiniishaya.github.io/SJ_Hackathon/ (sample data, no server)
 **Link to pitchdeck;**
 
 https://gamma.app/docs/ConnectSphere-Empowering-Farmers-Connecting-Communities-wd532hnmtnqqfxk
